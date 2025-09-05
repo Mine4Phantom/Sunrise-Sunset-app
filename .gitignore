@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+
+# Logs
+*.log
+
+# Ruby / Bundler
+/vendor/bundle/
+/server/db/*.sqlite3
+/server/db/*.sqlite3-journal
+
+# Node / npm
+/client/node_modules/
+/client/dist/
+/client/.vite/
+
+# Misc
+.idea/
+.vscode/
